@@ -1,3 +1,15 @@
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.**
+>
+> This project has been discontinued due to a lack of time and interest in continuing its development and maintenance.
+>
+> The repository is preserved in its current state for reference purposes. However, **there is no guarantee that the project will work as intended.** It may contain outdated code, unresolved issues, or compatibility problems.
+>
+> No further updates, bug fixes, or support should be expected.
+>
+> **Use at your own discretion.**
+
+
 # PDFGo
 
 PDFGo is an Android PDF reader built with **Kotlin** and **Jetpack Compose**. It is designed around a focused reading flow: open a PDF from a direct web link, read it in a dedicated viewer, and resume from where you left off.
