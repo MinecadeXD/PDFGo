@@ -92,7 +92,6 @@ PDFGo/
 - The password prompt currently present in the UI is **not a complete PDF password implementation**. Do not rely on it to unlock encrypted PDFs.
 - Text search is best-effort. The fallback parser handles common PDF text-stream patterns and is not a complete PDF text-extraction engine; scanned/image-only PDFs will not become searchable through OCR.
 - The current CI workflow builds a debug APK only. A production release needs a deliberate release-signing setup and a tested release build.
-- The repository currently has no `LICENSE` file. Until a license is added, others should not assume they have permission to reuse, modify, or redistribute this code.
 
 ## Security and privacy
 
@@ -107,4 +106,4 @@ Bug reports and focused pull requests are welcome. When reporting a problem, inc
 
 ## License
 
-No license has been added yet. See the note above before reusing this project.
+PDFGo is licensed under the [MIT License](LICENSE). You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the conditions in the license.
